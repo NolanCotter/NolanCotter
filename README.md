@@ -1,32 +1,16 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Nolan Cotter — homelab tooling, systems, and the web. Vancouver, B.C." src="assets/header-light.svg" width="100%">
-</picture>
+# Nolan Cotter
 
-I’m Nolan. I build tools for my homelab in Vancouver, BC. A lot of my projects start with a question I wish I could answer from a terminal.
+I’m a developer in Vancouver, BC building tools for servers, terminals, and local networks. Mostly Go, Rust, TypeScript, and Python.
 
-### What broke on the server?
+### Projects
 
-[Homelab Doctor](https://github.com/NolanCotter/homelab-doctor) checks a Linux box without changing it and collects a redacted report I can share. When I need to see what an app is doing, [otel-pocket](https://github.com/NolanCotter/otel-pocket) lets me inspect OpenTelemetry data locally.
+- [rgit](https://github.com/NolanCotter/rgit) — Rust-native, Git-compatible version control focused on small, fast commits.
+- [AirBridge](https://github.com/NolanCotter/AirBridge) — iPhone mirroring and control for Linux using AirPlay and Bluetooth AssistiveTouch.
+- [homelab-doctor](https://github.com/NolanCotter/homelab-doctor) — read-only Linux diagnostics for self-hosters.
+- [otel-pocket](https://github.com/NolanCotter/otel-pocket) — a local OpenTelemetry receiver and viewer without the usual observability stack.
+- [FlakeHarbor](https://github.com/NolanCotter/FlakeHarbor) — local-first analysis of flaky tests across JUnit reports.
+- [SecretSieve](https://github.com/NolanCotter/SecretSieve) — streaming secret redaction for CI logs and terminal output.
 
-### Why did this build fail again?
-
-I wrote [FlakeHarbor](https://github.com/NolanCotter/FlakeHarbor) to find tests that flip between passing and failing across JUnit reports. [SecretSieve](https://github.com/NolanCotter/SecretSieve) filters sensitive values out of the logs, and [sbom-lens](https://github.com/NolanCotter/sbom-lens) shows which dependencies changed between builds.
-
-### How much of Git can I rebuild in Rust?
-
-[rgit](https://github.com/NolanCotter/rgit) is my experiment in writing Git objects, reading packs, and making small commits quickly. The part I like most is checking the output against Git itself, byte for byte.
-
----
-
-<a href="https://github.com/NolanCotter/readme-pet"><img align="right" width="200" src="https://raw.githubusercontent.com/NolanCotter/readme-pet/main/assets/pet.svg" alt="Mochi, my README pet"></a>
-
-### Off the clock
-
-I’m also working on [iPhone mirroring for Linux](https://github.com/NolanCotter/AirBridge) and a [Minecraft crash log reader](https://github.com/NolanCotter/modpack-doctor).
-
-[Mochi](https://github.com/NolanCotter/readme-pet) lives in this README and feeds on commits.
-
-<br clear="right">
+Most of these started as tools I wanted on my own machines: small, local-first, and easy to inspect when something goes wrong.
 
 [Website](https://nolancotter.ca) · [LinkedIn](https://www.linkedin.com/in/nolan-cotter-989025391/) · [All repositories](https://github.com/NolanCotter?tab=repositories)
